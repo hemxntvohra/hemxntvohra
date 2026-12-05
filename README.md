@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hemant Vohra
 
-<!--
-**hemxntvohra/hemxntvohra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Engineering Technology graduate from Seneca Polytechnic.
+On network installation jobs in Markham, I’ve built network racks, mounted
+switches and firewalls, and installed structured cabling. I’m looking for
+an IT support or network technician role in the Greater Toronto Area.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Linux network services** — Configured DNS and DHCP on Fedora. When a client
+  couldn’t resolve a hostname, I used `nslookup` on both the client and server
+  to investigate.
+- **Raspberry Pi robot** — Co-built a robot that an operator could drive from
+  a browser while watching live video. I tested the controls and video delay
+  during remote operation.
+- **Vulnerability assessment** — Scanned lab systems with Nessus and documented
+  recommended fixes for high-risk findings.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/hemant-vohra/)
