@@ -7,8 +7,8 @@ I’m a Computer Engineering Technology graduate from Seneca Polytechnic. On net
 ## Selected projects
 
 - **[Linux Network Services Lab](https://github.com/hemxntvohra/linux-network-services-lab)** — Configured DNS and DHCP on Fedora. Used `nslookup` from the client and server to investigate a hostname resolution issue.
-- **Raspberry Pi Robot** — Co-built a robot with browser-based driving controls and live video. Tested the controls and video delay during remote operation.
-- **Defensive Vulnerability Assessment** — Scanned lab systems with Nessus and documented recommended fixes for high-risk findings.
+- **[Raspberry Pi Robot](https://github.com/hemxntvohra/hemxntvohra/blob/main/projects/raspberry-pi-robot/README.md)** — Co-built a robot with browser-based driving controls and live video. Tested the controls and video delay during remote operation.
+- **[Defensive Vulnerability Assessment](https://github.com/hemxntvohra/hemxntvohra/blob/main/projects/vulnerability-assessment/README.md)** — Scanned lab systems with Nessus and documented recommended fixes for high-risk findings.
 
 ## Contact
 
