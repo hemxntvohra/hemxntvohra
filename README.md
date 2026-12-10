@@ -7,7 +7,7 @@ an IT support or network technician role in the Greater Toronto Area.
 
 ## Selected projects
 
-- **Linux network services** — Configured DNS and DHCP on Fedora. When a client
+- **[Linux network services](https://github.com/hemxntvohra/linux-network-services-lab)** — Configured DNS and DHCP on Fedora. When a client
   couldn’t resolve a hostname, I used `nslookup` on both the client and server
   to investigate.
 - **Raspberry Pi robot** — Co-built a robot that an operator could drive from
